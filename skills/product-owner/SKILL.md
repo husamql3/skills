@@ -35,17 +35,24 @@ Rank by expected user impact relative to effort. Weigh severity, reach, frequenc
 
 ## Deliver the decision
 
-Open with the product's core job, its biggest weakness, and **#1** with a reason it beats the next option. Briefly state the scope and evidence gaps.
+For “What should we ship next?”, give one priority in five short lines. Aim for one sentence per line.
 
-Aim for **4 fixes, 4 improvements, and 4 new features**. Give each category equal investigation. Return fewer when the evidence runs out. Respect a narrower request.
+Lead with the action and user benefit in bold, e.g. **Keep rejected notes in the form so staff can retry without retyping.**
 
-Use one ranked table across categories. Include rank, recommendation, category, impact (high/medium/low), effort (S/M/L), and confidence (high/medium/low). Mark the best entry in each category. Estimate effort for the smallest useful version, including testing and rollout.
+**Why now** — Cite the strongest evidence and explain why this wins. Mention uncertainty that could change the choice.
 
-Follow the table with a short entry for each rank.
+**Scope** — State the smallest change and estimate hours or days including tests and rollout. If you can't estimate, say what's unknown.
 
-1. **Scenario** — Who is trying to do what, what happens today, and what does it cost them?
-2. **Evidence** — Cite the source and distinguish verified behavior from hypotheses about demand, frequency, or consequences.
-3. **Smallest change** — Describe what the user would experience afterward. For a feature, explain the unmet need, current or likely workaround, why it fits this product, and the smallest version worth shipping.
-4. **Success** — Name an observable outcome and how to measure it. Label proposed metrics and avoid invented baselines or targets.
+**Done when** — Give a check the reader can observe. Label any proposed success metric and avoid invented baselines or targets.
 
-Close with up to three things you would ship first and why, accounting for dependencies and the week available. Flag anything that needs validation before committing engineering time.
+**Next** — End with one action the reader can take in under two minutes. Give the exact command, file and line, or screen when known.
+
+If the evidence is too weak to build, lead with the cheapest check and say which result would change the decision. Skip irrelevant lines.
+
+### Match the request
+
+- **Focused question** — Answer directly. If asked for options, rank them with one trade-off each.
+- **Broad audit** — Investigate fixes, improvements, and features. Show up to five ranked priorities. Expand only the first. Give each remaining item one numbered line with the change, benefit, evidence, and effort. Flag work that needs validation or exceeds the budget.
+- **Full backlog** — Include all requested findings. Group long lists by theme in sets of up to five, keeping ranks visible. Display limits never restrict investigation or hide material risks.
+
+Use plain language. Number multi-step work with one action per step. On follow-ups, state what is complete and what remains. For errors, give the location, known cause, and fix. Skip preambles, tangents, recaps, and closing offers. When work remains, put a single **Next** line at the very end.

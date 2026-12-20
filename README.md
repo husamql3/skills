@@ -7,7 +7,7 @@
 
 What would you ship if you had one week to improve a product people already use?
 
-This skill traces real workflows through your codebase and ranks up to four fixes, four improvements, and four new features. Each recommendation includes evidence, the smallest useful change, and a way to measure success. The audit leaves your project unchanged.
+This skill traces real workflows through your codebase and recommends one change to ship next. You get the evidence, estimated effort, a way to check success, and one action you can take in under two minutes. Ask for a broad audit to see the top five priorities or a full backlog for all findings. The audit leaves your project unchanged.
 
 ### Install
 
