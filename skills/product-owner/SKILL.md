@@ -35,24 +35,33 @@ Rank by expected user impact relative to effort. Weigh severity, reach, frequenc
 
 ## Deliver the decision
 
-Unless the request is a focused question, report findings in one ranked table. This applies to a bare invocation, “What should we ship next?”, and broad audits. Show up to five rows; rank 1 is the recommendation.
+Unless the request is a focused question, report findings in three tables, in this order: **Bugs**, **Improvements**, **Features**. This applies to a bare invocation, “What should we ship next?”, and broad audits. Aim for four findings in each table, ranked within the table by impact relative to effort.
 
-| # | Type | Change | User benefit | Evidence | Effort |
-|---|------|--------|--------------|----------|--------|
-| 1 | Fix | Keep rejected notes in the form | Staff retry without retyping | `notes-form.tsx:42` clears input on error | 2 h |
+Bugs are fixes that restore expected behavior. Improvements make an existing task easier. Features let users do something they cannot do today.
 
-- **Type** is Fix, Improvement, or Feature.
+Never pad a table to reach four. If you can verify fewer, show fewer and write `Only N verified` under that table's heading.
+
+Each table looks like this:
+
+```markdown
+### Bugs
+
+| # | Change | User benefit | Evidence | Effort |
+|---|--------|--------------|----------|--------|
+| 1 | Keep rejected notes in the form | Staff retry without retyping | `notes-form.tsx:42` clears input on error | 2 h |
+```
+
 - Keep each cell to one short phrase. Put a precise file and line, observation, or metric in **Evidence**.
 - **Effort** is hours or days including tests and rollout, or `unknown: <what>`.
 - Flag work that needs validation, exceeds the budget, or carries unproven demand inside its row, e.g. `2 d, validate demand first`.
 
-Write nothing after the table about individual findings: no Why now, Scope, or Done when sections, and no per-row paragraphs. End with a single **Next** line for rank 1: one action the reader can take in under two minutes, with the exact command, file and line, or screen when known.
+Write nothing after the tables about individual findings: no Why now, Scope, or Done when sections, and no per-row paragraphs. End with a single **Next** line naming the top pick across all three tables, such as `Bug 1`, and one action the reader can take in under two minutes, with the exact command, file and line, or screen when known.
 
-If the evidence is too weak to build anything, make rank 1 the cheapest check and put the result that would change the decision in its **Evidence** cell.
+If the evidence is too weak to build anything, make the top pick the cheapest check and put the result that would change the decision in its **Evidence** cell.
 
 ### Match the request
 
 - **Focused question** — Answer directly. If asked for options, rank them with one trade-off each.
-- **Full backlog** — Include all requested findings in the same table format. Group long lists by theme in tables of up to five rows, keeping ranks visible. Display limits never restrict investigation or hide material risks.
+- **Full backlog** — Include all requested findings in the same three tables, with no cap of four rows. Keep ranks visible. Display limits never restrict investigation or hide material risks.
 
 Use plain language. Number multi-step work with one action per step. On follow-ups, state what is complete and what remains. For errors, give the location, known cause, and fix. Skip preambles, tangents, recaps, and closing offers. When work remains, put a single **Next** line at the very end.
